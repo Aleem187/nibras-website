@@ -114,7 +114,7 @@ h1,h2,h3{font-family:var(--font-display); font-weight:700; line-height:1.15; let
 .hero-arcs .arc-slate{stroke:var(--slate); animation-delay:.8s; opacity:.45;}
 @keyframes draw{ to{stroke-dashoffset:0;} }
 
-.hero-content{position:relative; z-index:3; max-width:760px;}
+.hero-content{position:relative; z-index:3; max-width:1150px;}
 .hero-beacon{width:106px; height:106px; margin-bottom:32px; position:relative;}
 .hero-beacon img{width:100%; height:100%; border-radius:50%; animation:flicker 5s ease-in-out infinite; filter:drop-shadow(0 0 18px rgba(233,205,155,.4));}
 .hero-beacon::after{content:""; position:absolute; inset:-30px; border-radius:50%; background:radial-gradient(circle, rgba(233,205,155,.3) 0%, rgba(233,205,155,0) 70%); animation:glow 4s ease-in-out infinite; z-index:-1;}
